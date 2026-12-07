@@ -20,7 +20,7 @@ In this experiment, a Personal Productivity Assistant is developed using ChatGPT
 
 The application uses prompt engineering techniques to generate accurate, useful, and personalized responses.
 
-### MAIN PROMPT
+## MAIN PROMPT
 
 Design a personal productivity assistant that can help manage daily tasks, schedule reminders, suggest wellness tips, and answer general queries.
 
@@ -54,7 +54,7 @@ My tasks are:
 
 Organize these tasks according to priority and provide a daily plan.
 
-**Expected Output:**
+## Expected Output:
 
 | Priority | Task |
 |----------|------|
@@ -80,7 +80,7 @@ Create an effective daily timetable from 8 AM to 6 PM.
 
 Consider task priority, task duration, break times, fixed appointments, and avoid overlapping activities.
 
-**Expected Output:**
+## Expected Output:
 
 | Time | Activity |
 |------|----------|
@@ -108,7 +108,7 @@ Include:
 4. Healthy food habits.
 5. Regular screen breaks.
 
-**Expected Output:**
+## Expected Output:
 
 1. Drink sufficient water throughout the day.
 2. Exercise or walk for 20-30 minutes.
@@ -126,7 +126,7 @@ Answer the user's questions in simple English. Provide clear explanations, relev
 
 User question: Explain the importance of time management for students.
 
-**Expected Output:**
+## Expected Output:
 
 Time management is important for students because:
 
@@ -169,7 +169,7 @@ Always use simple English, tables, and bullet points wherever appropriate.
 
 Ask for missing information when necessary. Never claim that a reminder has been saved unless a connected application actually performs that action.
 
-**Expected Output:**
+## Expected Output:
 
 PERSONAL PRODUCTIVITY ASSISTANT
 
