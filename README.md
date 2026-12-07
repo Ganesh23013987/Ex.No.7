@@ -1,6 +1,5 @@
 
-# EX.NO: 7 - DEVELOP A PROMPT-BASED APPLICATION USING CHATGPT
-
+# Exno.7-Develop a prompt-based application tailored to their personal needs, fostering creativity and practical problem-solving skills while leveraging the capabilities of large language models.
 
 ## AIM
 To develop a prompt-based application using ChatGPT that helps users organize daily tasks, schedule reminders, suggest wellness tips, and answer general queries. To demonstrate how prompt engineering techniques can be used to develop a personalized productivity assistant using Large Language Models (LLMs).
