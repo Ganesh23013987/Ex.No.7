@@ -1,11 +1,6 @@
 
 # EX.NO: 7 - DEVELOP A PROMPT-BASED APPLICATION USING CHATGPT
 
-## Date:
-07/12/2026
-
-## Register No:
-Enter your Register Number
 
 ## AIM
 To develop a prompt-based application using ChatGPT that helps users organize daily tasks, schedule reminders, suggest wellness tips, and answer general queries. To demonstrate how prompt engineering techniques can be used to develop a personalized productivity assistant using Large Language Models (LLMs).
